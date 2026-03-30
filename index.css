@@ -1,0 +1,196 @@
+/* PAGE ANIMATION */
+body{
+  font-family: Arial, sans-serif;
+  margin:0;
+   background: linear-gradient(120deg, #dbeafe, #f0f9ff);
+  animation: fadePage 1.2s ease-in;
+}
+
+@keyframes fadePage{
+  from{opacity:0; transform:translateY(20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+/* HEADER */
+
+.header{
+  background: linear-gradient(90deg, #374151, #111827);
+  color:whitesmoke;
+  padding:10px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  font-size:20px;
+  font-weight:bold;
+  box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.header img{
+  height:90px;
+  transition: transform 0.5s;
+}
+
+.header img:hover{
+  transform:rotate(10deg) scale(1.1);
+}
+
+.bank-name{
+  flex-grow:1;
+  text-align:center;
+  letter-spacing:2px;
+}
+
+/* MAIN CONTAINER */
+
+.container{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:40px;
+}
+
+/* FORM DESIGN */
+
+form{
+  display:flex;
+  flex-direction:column;
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+  animation: slideForm 1s ease;
+}
+
+@keyframes slideForm{
+  from{transform:translateX(-50px); opacity:0;}
+  to{transform:translateX(0); opacity:1;}
+}
+
+.container h1{
+  text-align:center;
+  margin-bottom:10px;
+}
+
+/* INPUT FIELDS */
+
+input,textarea{
+  width:250px;
+  padding:10px;
+  margin:10px 0;
+  font-size:16px;
+  border-radius:6px;
+  border:2px solid #ccc;
+  transition:0.4s;
+}
+
+/* INPUT HOVER EFFECT */
+
+input:hover,textarea:hover{
+  border-color:purple;
+  transform:scale(1.03);
+}
+
+/* INPUT FOCUS */
+
+input:focus,textarea:focus{
+  border-color:purple;
+  box-shadow:0 0 10px rgba(128,0,128,0.5);
+}
+
+/* BUTTON */
+
+.btn{
+  background:linear-gradient(45deg,purple,deeppink);
+  color:white;
+  padding:10px;
+  font-size:18px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  margin-top:10px;
+  transition:0.4s;
+}
+
+.btn:hover{
+  transform:scale(1.1);
+  box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.btn:active{
+  transform:scale(0.95);
+}
+
+/* BANK IMAGE */
+
+.main-content{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.bank-image{
+  height:420px;
+  border-radius:15px;
+  animation: floatImage 4s infinite ease-in-out;
+  transition:0.5s;
+}
+
+.bank-image:hover{
+  transform:scale(1.08);
+}
+
+
+.submitMsg {
+  color: green;
+  font-size: 2rem;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: lightyellow;
+  font-weight: 700;
+  /* margin-bottom: 1px; */
+
+
+
+
+}
+
+
+.btn {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  background-color: purple;
+  color: white;
+  padding: 8px 12px;
+  font-size: 20px;
+  border-radius: 14px;
+  border: 2px solid white;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+
+/* FLOATING ANIMATION */
+
+
+
+
+@keyframes floatImage{
+  0%{transform:translateY(0);}
+  50%{transform:translateY(-15px);}
+  100%{transform:translateY(0);}
+}
+
+/* FOOTER */
+
+.footer{
+    background: linear-gradient(90deg, #f59e0b, #b45309);
+    color: white;
+  padding:12px;
+  text-align:center;
+  font-size:17px;
+  font-weight:bold;
+  margin-top:30px;
+}

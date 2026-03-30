@@ -1,0 +1,161 @@
+/* BODY */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(120deg, #dbeafe, #f0f9ff);
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(90deg, #374151, #111827);
+    color: white;
+    padding: 15px;
+    position: relative;
+    animation: slideDown 0.8s ease;
+}
+
+.logo {
+    position: absolute;
+    left: 20px;
+}
+
+.logo img {
+    height: 60px;
+    transition: 0.4s;
+}
+
+/* LOGO HOVER */
+.logo img:hover {
+    transform: rotate(10deg) scale(1.1);
+}
+
+/* CONTAINER */
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px;
+}
+
+/* LOGIN CARD */
+.login-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 280px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    animation: slideLeft 1s ease;
+    transition: 0.4s;
+}
+
+/* CARD HOVER */
+.login-card:hover {
+    transform: translateY(-10px) scale(1.03);
+}
+
+/* INPUTS */
+.login-card input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+/* INPUT FOCUS */
+.login-card input:focus {
+    border-color: #2563eb;
+    transform: scale(1.05);
+    outline: none;
+}
+
+/* BUTTON */
+.login-card button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #2563eb, #1e40af);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* BUTTON HOVER */
+.login-card button:hover {
+    transform: scale(1.08);
+    background: linear-gradient(90deg, #1e40af, #2563eb);
+}
+
+/* BUTTON CLICK */
+.login-card button:active {
+    transform: scale(0.92);
+}
+
+/* IMAGE */
+.image-box img {
+    height: 350px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    animation: slideRight 1.2s ease;
+    transition: 0.4s;
+}
+
+/* IMAGE HOVER */
+.image-box img:hover {
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+.footer {
+    background: linear-gradient(90deg, #f59e0b, #b45309);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 170px;
+    animation: fadeUp 1.2s ease;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes slideDown {
+    from {transform: translateY(-60px); opacity: 0;}
+    to {transform: translateY(0); opacity: 1;}
+}
+
+@keyframes slideLeft {
+    from {transform: translateX(-100px); opacity: 0;}
+    to {transform: translateX(0); opacity: 1;}
+}
+
+@keyframes slideRight {
+    from {transform: translateX(100px); opacity: 0;}
+    to {transform: translateX(0); opacity: 1;}
+}
+
+@keyframes fadeUp {
+    from {transform: translateY(50px); opacity: 0;}
+    to {transform: translateY(0); opacity: 1;}
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .image-box img {
+        margin-top: 20px;
+        height: 250px;
+    }
+}

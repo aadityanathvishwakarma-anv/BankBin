@@ -1,0 +1,184 @@
+/* PAGE FADE */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: linear-gradient(120deg, #dbeafe, #f0f9ff);
+  animation: pageFade 1.2s ease;
+}
+
+@keyframes pageFade{
+  from{opacity:0;}
+  to{opacity:1;}
+}
+
+/* HEADER */
+.header {
+  background: linear-gradient(90deg, #374151, #111827);
+  color: whitesmoke;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 20px;
+  font-weight: bold;
+  animation: slideDown 1s ease;
+}
+
+@keyframes slideDown{
+  from{
+    transform: translateY(-100px);
+    opacity:0;
+  }
+  to{
+    transform: translateY(0);
+    opacity:1;
+  }
+}
+
+.header img {
+  height: 100px;
+  transition: transform 0.4s;
+}
+
+.header img:hover{
+  transform: rotate(10deg) scale(1.1);
+}
+
+.bank-name {
+  flex-grow: 1;
+  text-align: center;
+}
+
+/* SUCCESS TEXT */
+h1{
+  text-align:center;
+  font-size:32px;
+  margin-top:40px;
+  color:#333;
+  animation: textPop 1.5s ease;
+}
+
+@keyframes textPop{
+  0%{
+    transform:scale(0.5);
+    opacity:0;
+  }
+  70%{
+    transform:scale(1.1);
+  }
+  100%{
+    transform:scale(1);
+    opacity:1;
+  }
+}
+
+/* SUCCESS IMAGE FLOAT */
+.last img{
+  max-height:300px;
+  max-width:400px;
+  margin-left:600px;
+  margin-top:50px;
+  border-radius:40%;
+  animation: floatImage 4s ease-in-out infinite;
+  box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+@keyframes floatImage{
+  0%{
+    transform:translateY(0px);
+  }
+  50%{
+    transform:translateY(-15px);
+  }
+  100%{
+    transform:translateY(0px);
+  }
+}
+
+/* BUTTON */
+.nav-button {
+  display: block;
+  background: linear-gradient(45deg,#007bff,#00c6ff);
+  color: white;
+  padding: 18px;
+  margin-bottom: 30px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 40px;
+  transition: 0.4s;
+  height: 30px;
+  width: 220px;
+  margin-left: 680px;
+  font-size:18px;
+  font-weight:bold;
+  box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* BUTTON HOVER */
+.nav-button:hover{
+  transform:scale(1.1);
+  background: linear-gradient(45deg,#ff416c,#ff4b2b);
+  box-shadow:0 0 20px rgba(0,0,0,0.5);
+}
+
+/* FOOTER */
+.footer {
+    background: linear-gradient(90deg, #f59e0b, #b45309);
+  color:white;
+  text-align: center;
+  padding: 10px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  animation: fadeUp 1.5s ease;
+}
+
+@keyframes fadeUp{
+  from{
+    transform:translateY(80px);
+    opacity:0;
+  }
+  to{
+    transform:translateY(0);
+    opacity:1;
+  }
+}
+
+/* BACKGROUND FLOATING LIGHTS */
+body::before{
+  content:"";
+  position:fixed;
+  width:250px;
+  height:250px;
+  background:rgba(0,123,255,0.2);
+  border-radius:50%;
+  top:20%;
+  left:10%;
+  filter:blur(120px);
+  animation: moveLight 8s infinite alternate;
+  z-index:-1;
+}
+
+body::after{
+  content:"";
+  position:fixed;
+  width:250px;
+  height:250px;
+  background:rgba(255,0,150,0.2);
+  border-radius:50%;
+  bottom:20%;
+  right:10%;
+  filter:blur(120px);
+  animation: moveLight2 10s infinite alternate;
+  z-index:-1;
+}
+
+@keyframes moveLight{
+  from{transform:translateY(0);}
+  to{transform:translateY(-60px);}
+}
+
+@keyframes moveLight2{
+  from{transform:translateY(0);}
+  to{transform:translateY(60px);}
+}
